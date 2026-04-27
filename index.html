@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Connect2</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/7a4b62b0a4.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<div id="splash" class="screen active">
+    <div class="floating">
+        <img src="WhatsApp Image 2026-02-16 at 22.37.29.jpeg" width="250">
+    </div>
+    <h2>Welcome to Connect2</h2>
+</div>
+
+<div id="login" class="screen">
+    <div class="login-box">
+        <h2>Login</h2>
+        <input type="text" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <button onclick="goToContacts()">Login</button>
+    </div>
+</div>
+
+
+<div id="contacts" class="screen">
+    <h2>Chats</h2>
+
+    <div class="contact" onclick="openChat('Priyanshu')">
+        <img src="">
+        <div>
+            <h4>Priyanshu</h4>
+            <p>Hello how are you?</p>
+        </div>
+        <span class="time">23m</span>
+    </div>
+
+    <div class="contact" onclick="openChat('Ishani')">
+        <img src="">
+        <div>
+            <h4>Ishani</h4>
+            <p>Hello</p>
+        </div>
+        <span class="time">30m</span>
+    </div>
+</div>
+
+<div id="chat" class="screen">
+    <div class="chat-header">
+        <button onclick="goToContacts()">⬅</button>
+        <h3 id="chatName">Priyanshu</h3>
+        <i class="fas fa-video video-icon"></i>
+    </div>
+
+    <div class="messages" id="messages">
+        <div class="message sent">Hello!</div>
+        <div class="message received">Hi there!</div>
+    </div>
+
+
+    <div class="chat-input">
+        <i class="fas fa-paperclip"></i>
+        <i class="fas fa-image"></i>
+        <input type="text" id="msgInput" placeholder="Type a message">
+        <button onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
